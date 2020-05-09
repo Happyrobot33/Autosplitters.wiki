@@ -1,1 +1,1 @@
-test
+The way this autosplitter works is by using [Livesplit's ASL](https://github.com/LiveSplit/LiveSplit/blob/master/Documentation/Auto-Splitters.md) language. this language uses the games memory to determine when to split and reset.
